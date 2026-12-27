@@ -14,9 +14,9 @@ A top-down arcade heist getaway game built with HTML5 Canvas and procedural Web 
   6. Grand Art Museum → Harbor Ferry (`HARD+`, +1,150 coins, Helicopter spotlight)
   7. Central City Bank → Airstrip Hangar (`VERY HARD`, +1,550 coins, SWAT + Helicopter)
   8. Federal Gold Reserve → Secret Helipad (`EXTREME`, +2,500 coins, Full SWAT fleet + Helicopter)
-- **True 2D City Grid & 90° Turns (Zero Auto-Cornering)**: Drive freely through city blocks and right-angle intersections—you control all steering, gas, braking, and reversing yourself! Follow the glowing street GPS arrows, pulsing 90° turn chevrons, and live city minimap.
+- **Open 2D City Grid & 90° Turns (Pick Your Own Route!)**: Drive freely through city blocks and right-angle intersections—you control all steering, gas, braking, and reversing yourself! A glowing green compass arrow and live city minimap point toward the safehouse endpoint so you choose which streets and 90° corners to take.
 - **Handbrake Drifting & Drift Boosts**: Hold `Shift` while turning into a 90° corner to kick the rear end out into a real 2D power slide, leave twin tire skid marks through intersections, recharge Nitro, and release for a **Drift Boost**!
-- **Grid-Navigating Police Pursuit**: Police cruisers and SWAT vans pathfind around city blocks and drift through 90° intersections with flashing sirens to hunt you down. If they reach your car before you make it to the safehouse, you're **BUSTED!**
+- **Rear-Pursuit Police Chase**: All police cruisers and SWAT vans pursue strictly from behind along your trail through 90° corners with flashing sirens—never ambushing head-on. If they catch up to your car before you reach the safehouse, you're **BUSTED!**
 - **Win Screen & Coin Rewards**: Reach the target safehouse to celebrate with your crew, earn heist loot + road coins + speed bonuses, and spend your stash in the **Getaway Garage** on upgrades and faster rides.
 
 ## Controls
