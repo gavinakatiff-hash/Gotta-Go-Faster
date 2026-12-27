@@ -14,14 +14,16 @@ A top-down arcade heist getaway game built with HTML5 Canvas and procedural Web 
   6. Grand Art Museum → Harbor Ferry (`HARD+`, +1,150 coins, Helicopter spotlight)
   7. Central City Bank → Airstrip Hangar (`VERY HARD`, +1,550 coins, SWAT + Helicopter)
   8. Federal Gold Reserve → Secret Helipad (`EXTREME`, +2,500 coins, Full SWAT fleet + Helicopter)
-- **Active Police Pursuit**: Cruisers weave through traffic with flashing red/blue sirens and try to intercept your car. If the police reach you before you hit the safehouse, you're **BUSTED!**
+- **Winding Corners & Arcade Drifting**: Every heist features custom sweeping curves, S-bends, and sharp turns with red/white apex rumble strips, corner chevron signs, and live turn warnings. Hold `↓ / S` or `Shift` while steering to power-slide around corners, leave tire skid marks, recharge Nitro, and release for a **Drift Mini-Turbo Boost**!
+- **Active Police Pursuit**: Cruisers weave and drift through corners with flashing red/blue sirens trying to intercept your car. If the police reach you before you hit the safehouse, you're **BUSTED!**
 - **Win Screen & Coin Rewards**: Reach the target safehouse to celebrate with your crew, earn heist loot + road coins + speed bonuses, and spend your stash in the **Getaway Garage** on upgrades and faster rides.
 
 ## Controls
 
 - **Steer**: `← / →` or `A / D`
-- **Gas / Brake**: `↑ / W` (extra gas), `↓ / S` (brake for tight gaps)
-- **Nitro Boost**: `Space` (or `Shift`)
+- **Drift Corners**: Hold `↓ / S` or `Shift` while steering (charges a **Drift Boost** & Nitro!)
+- **Gas / Brake**: `↑ / W` (extra gas), `↓ / S` without steering (brake)
+- **Nitro Boost**: `Space`
 - **Pause / Mute / Music**: `P` (or `Esc`) / `M` / `N`
 
 ## Running Locally
