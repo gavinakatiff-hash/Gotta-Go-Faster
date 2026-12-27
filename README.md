@@ -14,15 +14,16 @@ A top-down arcade heist getaway game built with HTML5 Canvas and procedural Web 
   6. Grand Art Museum → Harbor Ferry (`HARD+`, +1,150 coins, Helicopter spotlight)
   7. Central City Bank → Airstrip Hangar (`VERY HARD`, +1,550 coins, SWAT + Helicopter)
   8. Federal Gold Reserve → Secret Helipad (`EXTREME`, +2,500 coins, Full SWAT fleet + Helicopter)
-- **Winding Corners & Arcade Drifting**: Every heist features custom sweeping curves, S-bends, and sharp turns with red/white apex rumble strips, corner chevron signs, and live turn warnings. Hold `↓ / S` or `Shift` while steering to power-slide around corners, leave tire skid marks, recharge Nitro, and release for a **Drift Mini-Turbo Boost**!
-- **Active Police Pursuit**: Cruisers weave and drift through corners with flashing red/blue sirens trying to intercept your car. If the police reach you before you hit the safehouse, you're **BUSTED!**
+- **True 2D City Grid & 90° Turns (Zero Auto-Cornering)**: Drive freely through city blocks and right-angle intersections—you control all steering, gas, braking, and reversing yourself! Follow the glowing street GPS arrows, pulsing 90° turn chevrons, and live city minimap.
+- **Handbrake Drifting & Drift Boosts**: Hold `Shift` while turning into a 90° corner to kick the rear end out into a real 2D power slide, leave twin tire skid marks through intersections, recharge Nitro, and release for a **Drift Boost**!
+- **Grid-Navigating Police Pursuit**: Police cruisers and SWAT vans pathfind around city blocks and drift through 90° intersections with flashing sirens to hunt you down. If they reach your car before you make it to the safehouse, you're **BUSTED!**
 - **Win Screen & Coin Rewards**: Reach the target safehouse to celebrate with your crew, earn heist loot + road coins + speed bonuses, and spend your stash in the **Getaway Garage** on upgrades and faster rides.
 
 ## Controls
 
-- **Steer**: `← / →` or `A / D`
-- **Drift Corners**: Hold `↓ / S` or `Shift` while steering (charges a **Drift Boost** & Nitro!)
-- **Gas / Brake**: `↑ / W` (extra gas), `↓ / S` without steering (brake)
+- **Gas / Brake & Reverse**: `↑ / W` (gas), `↓ / S` (brake / reverse)
+- **Steer 90° Corners**: `← / →` or `A / D` (100% manual steering!)
+- **Handbrake Drift**: Hold `Shift` while turning (charges a **Drift Boost** & Nitro!)
 - **Nitro Boost**: `Space`
 - **Pause / Mute / Music**: `P` (or `Esc`) / `M` / `N`
 
