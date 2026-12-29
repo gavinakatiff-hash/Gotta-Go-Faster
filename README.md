@@ -1,6 +1,6 @@
-# Gotta Go Faster — 8-Heist Police Chase Getaway
+# Gotta Go Faster 3D — 8-Heist Police Chase Getaway
 
-A top-down arcade heist getaway game built with HTML5 Canvas and procedural Web Audio. Pull up outside the robbery location, wait for your **3-person crew** (Vinnie, Roxy, and Tank) to sprint out with the loot and pile into your car, then outrun the pursuing police to reach the safehouse before they catch you!
+A 3D WebGL (Three.js) open-city heist getaway game with procedural Web Audio. Pull up outside the robbery location in 3D, wait for your **3-person crew** (Vinnie, Roxy, and Tank) to sprint out with the loot and pile into your car, then drift through 90° city intersections and roadblocks to reach the safehouse before the police catch you!
 
 ## Features
 
@@ -25,6 +25,7 @@ A top-down arcade heist getaway game built with HTML5 Canvas and procedural Web 
 - **Steer 90° Corners**: `← / →` or `A / D` (100% manual steering!)
 - **Handbrake Drift**: Hold `Shift` while turning (charges a **Drift Boost** & Nitro!)
 - **Nitro Boost**: `Space`
+- **Switch 3D Camera**: `C` (3D Chase Cam, Low Action Cam, High Overhead 3D)
 - **Pause / Mute / Music**: `P` (or `Esc`) / `M` / `N`
 
 ## Running Locally
